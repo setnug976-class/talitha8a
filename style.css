@@ -168,6 +168,7 @@ nav ul li a:hover {
     min-width: 300px;
     border-radius: 0 0 0 40px;
     border-left: 12px groove #ff10a3;
+    min-width:300px;
 }
 .project-card h3 {
     color: #ff0080;
