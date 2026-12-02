@@ -180,6 +180,9 @@ nav ul li a:hover {
     cursor: pointer;
 
 }
+.project-card img {
+    width:80%;
+}
 /* ===== CONTACT: 2 columns ===== */
   .contact {
     display: flex;
